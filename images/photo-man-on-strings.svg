@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img">
+  <rect width="1200" height="800" fill="#4A2E1E"/>
+  <circle cx="960" cy="144" r="176" fill="#54321E"/>
+  <circle cx="168" cy="608" r="144" fill="#3A2418" opacity="0.9"/>
+  <path d="M96 464 C 384 320, 696 592, 1104 400" fill="none" stroke="#F0D7C2" stroke-width="12" opacity="0.4"/>
+  <text x="84" y="720" fill="#F6E7D6" opacity="0.34" font-family="Georgia, serif" font-size="102">STRINGS</text>
+</svg>

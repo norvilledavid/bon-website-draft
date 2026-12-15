@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img">
+  <rect width="800" height="1000" fill="#2C1A12"/>
+  <circle cx="640" cy="180" r="176" fill="#8C5A34"/>
+  <circle cx="112" cy="760" r="144" fill="#65402A" opacity="0.9"/>
+  <path d="M64 580 C 256 400, 464 740, 736 500" fill="none" stroke="#F0D7C2" stroke-width="12" opacity="0.4"/>
+  <text x="56" y="900" fill="#F6E7D6" opacity="0.34" font-family="Georgia, serif" font-size="68">1969</text>
+</svg>

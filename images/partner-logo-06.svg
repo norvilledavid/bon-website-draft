@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <rect width="640" height="360" fill="#FFFcf8"/>
+  <rect x="16" y="16" width="608" height="328" fill="none" stroke="#C4A88E" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="320.0" y="180.0" text-anchor="middle" fill="#8A6248" font-family="Georgia, serif" font-size="43">LOGO</text>
+</svg>
