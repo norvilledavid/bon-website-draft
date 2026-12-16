@@ -163,6 +163,7 @@ p:last-child { margin-bottom: 0; }
   color: var(--brown-deep);
 }
 .btn-on-dark:hover { background: #fff; color: var(--brown-deep); }
+a.btn-on-dark, a.btn-on-dark:link, a.btn-on-dark:visited, .band a.btn-on-dark, section a.btn.btn-on-dark { color: var(--brown-deep) !important; }
 
 .play {
   display: inline-flex;
