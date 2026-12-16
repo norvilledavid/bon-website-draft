@@ -275,6 +275,16 @@ p:last-child { margin-bottom: 0; }
 
 .logo:hover { color: var(--ink); }
 
+.logo-img {
+  display: block;
+  height: 3.6rem;
+  width: auto;
+}
+.site-footer .logo-img {
+  height: 5.4rem;
+}
+
+
 .logo-mark {
   width: 2.6rem;
   height: 2.6rem;
